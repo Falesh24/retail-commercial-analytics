@@ -8,3 +8,4 @@ data/raw/*.xlsx
 data/raw/*.csv
 *.xlsx~
 EOF
+~$*
