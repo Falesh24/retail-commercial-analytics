@@ -1,0 +1,44 @@
+country_name,region_group,completed_orders,unique_buyers,gross_sales_gbp,cancellations_gbp,net_revenue_gbp,cancellation_rate_pct
+United Kingdom,UK,38051,5335,16813974.45,-638274.36,15986060.32,3.8
+EIRE,International,581,3,623414.16,-20297.55,609953.78,3.26
+Netherlands,International,217,22,549773.41,-3677.98,548330.7,0.67
+Germany,International,753,107,383289.0,-8715.49,411959.16,2.27
+France,International,598,93,311090.29,-17659.09,321733.39,5.68
+Australia,International,89,15,167800.01,-1517.86,166444.42,0.9
+Switzerland,International,85,22,94024.59,-1106.53,99403.06,1.18
+Spain,International,144,38,97766.75,-12955.19,91013.44,13.25
+Sweden,International,99,19,86319.14,-1973.97,87775.52,2.29
+Denmark,International,42,12,67422.69,-4067.1,64459.59,6.03
+Belgium,International,143,29,56993.17,-394.28,63208.89,0.69
+Portugal,International,85,23,47338.27,-630.28,51403.68,1.33
+Channel Islands,International,54,13,44030.33,-2188.52,41080.18,4.97
+Japan,International,33,10,43023.91,-3277.14,39662.1,7.62
+Norway,International,39,12,38575.36,-161.68,35455.91,0.42
+Italy,International,59,17,28937.5,-710.7,30254.1,2.46
+Finland,International,54,13,25180.1,-90.44,29514.45,0.36
+Cyprus,International,35,11,24484.26,-496.7,24032.56,2.03
+Austria,International,40,13,20297.01,-225.41,23177.6,1.11
+Greece,International,18,5,18711.19,-50.7,18995.49,0.27
+Hong Kong,International,9,0,13666.45,-10.95,13830.5,0.08
+Singapore,International,8,1,13158.16,0.0,13158.16,0.0
+Israel,International,10,4,11328.81,-227.44,11101.37,2.01
+Poland,International,28,6,10214.29,-374.36,10279.93,3.67
+United Arab Emirates,International,12,4,10273.23,-645.08,9948.65,6.28
+Unspecified,International,24,6,10927.16,-22.0,9678.47,0.2
+USA,International,16,8,7920.01,-2080.32,6286.54,26.27
+Malta,International,7,2,4757.34,-90.12,5192.22,1.89
+Iceland,International,8,1,4921.53,0.0,4921.53,0.0
+Lithuania,International,6,1,4892.68,0.0,4892.68,0.0
+Canada,International,7,5,4332.1,0.0,4883.04,0.0
+RSA,International,3,2,3369.03,0.0,3369.03,0.0
+Thailand,International,2,1,3070.54,0.0,3070.54,0.0
+Bahrain,International,10,2,3109.79,-248.24,2861.55,7.98
+Lebanon,International,2,1,1905.58,0.0,1865.91,0.0
+Brazil,International,2,2,1411.87,0.0,1411.87,0.0
+European Community,International,3,1,1159.25,-8.5,1291.75,0.73
+Bermuda,International,1,0,1253.14,0.0,1253.14,0.0
+Korea,International,2,2,1118.51,-168.69,949.82,15.08
+Czech Republic,International,2,1,786.74,-115.02,707.72,14.62
+West Indies,International,1,1,536.41,0.0,536.41,0.0
+Saudi Arabia,International,1,1,145.92,-14.75,131.17,10.11
+Nigeria,International,1,1,112.57,-147.05,-6.66,130.63

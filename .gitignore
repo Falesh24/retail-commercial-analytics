@@ -1,0 +1,10 @@
+cat << 'EOF' > .gitignore
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+data/raw/*.xlsx
+data/raw/*.csv
+*.xlsx~
+EOF

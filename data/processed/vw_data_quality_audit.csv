@@ -1,0 +1,13 @@
+tx_type,customer_status,order_tier,line_items,distinct_invoices,total_amount_gbp
+ADJUSTMENT,Registered Customer,Retail (Qty < 12),3368,3263,5230.09
+ADJUSTMENT,Registered Customer,Wholesale (Qty >= 12),172,162,4397.67
+ADJUSTMENT,Guest / Missing CustomerID,Wholesale (Qty >= 12),18,18,405.84
+ADJUSTMENT,Guest / Missing CustomerID,Retail (Qty < 12),2058,1994,-88693.13
+CANCELLATION,Guest / Missing CustomerID,Wholesale (Qty >= 12),2419,2330,-4406.8
+CANCELLATION,Guest / Missing CustomerID,Retail (Qty < 12),1488,1257,-9669.39
+CANCELLATION,Registered Customer,Retail (Qty < 12),14427,6396,-153178.69
+CANCELLATION,Registered Customer,Wholesale (Qty >= 12),3072,1404,-555368.61
+SALE,Registered Customer,Wholesale (Qty >= 12),245055,31734,11154171.54
+SALE,Registered Customer,Retail (Qty < 12),531584,31140,5914411.18
+SALE,Guest / Missing CustomerID,Retail (Qty < 12),220197,3922,1796783.01
+SALE,Guest / Missing CustomerID,Wholesale (Qty >= 12),9178,2026,791450.97
