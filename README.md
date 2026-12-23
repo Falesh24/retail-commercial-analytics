@@ -65,6 +65,7 @@ PostgreSQL Star Schema (7 Tables + 4 Analytical Views)
 
 ### Excel Commercial MIS & ABC Pareto Audit
 ![Excel Target MIS](screenshots/excel_tab1_mis.png)
+![Excel Target MIS Chart](screenshots/excel_tab1_mis_chart.png)
 ![Excel ABC Pareto & DQ Audit](screenshots/excel_tab2_pareto.png)
 
 ---
