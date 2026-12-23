@@ -1,6 +1,6 @@
 # End-to-End Retail Commercial Performance & Customer Retention Analytics
 
-An end-to-end commercial analytics, data engineering, and statistical inference pipeline built on **1,067,371 raw transaction records** (`£20.48M` gross sales; `£18.86M` net realized revenue) from the **UCI Online Retail II** dataset (Dec 2009 – Dec 2011).
+An end-to-end commercial analytics, data engineering, and statistical inference pipeline built on **1,067,371 raw transaction records** (`£19.66M` gross sales; `£18.86M` net realized revenue) from the **UCI Online Retail II** dataset (Dec 2009 – Dec 2011).
 
 - **Live Interactive Tableau Public Dashboard:** [View Commercial & Retention Dashboard](https://public.tableau.com/app/profile/falesh.sahu/viz/CommercialPerformanceCustomerRetentionAnalytics/ExecutiveCommercialTargetPerformance)
 - **Tech Stack:** PostgreSQL (7-Table Star Schema, CTEs, Window Functions) · Python (`pandas`, `SciPy`, `Statsmodels`, `SQLAlchemy`) · Excel Commercial MIS (`XLOOKUP`, `SUMIFS`, `COUNTIFS`, Conditional Formatting) · Tableau Public
